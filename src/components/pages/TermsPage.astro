@@ -18,7 +18,7 @@ const locale = resolveLocale(Astro.currentLocale);
             {locale === "zh" ? (
                 <>
                     <h1>服务条款</h1>
-                    <p class="text-secondary">最后更新：2026 年 8 月 12 日</p>
+                    <p class="text-secondary">最后更新：2026 年 12 月 22 日</p>
 
                     <p>
                         本服务条款（以下简称"本条款"）是您与 <strong>WANG HAILONG</strong>（Trending AI 的运营者，
@@ -63,20 +63,25 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>
                         <strong>Pro 订阅为自动续费服务。</strong>除非您在当前计费周期结束前取消，
                         订阅将按相同周期自动续订，并按届时有效的价格收取费用。
-                        每期扣费金额与扣费时间会在您购买时明确展示，续费前我们或支付服务商会向您发送通知。
+                        每期扣费金额与扣费周期会在您购买时明确展示。支付服务商只在部分情况下发送续费提醒，
+                        请以您的订阅页面显示的到期日为准。
                     </p>
 
                     <h3>取消订阅</h3>
                     <p>
                         您可以随时取消订阅，取消后当前计费周期内仍可继续使用 Pro 权益，到期后不再续费。
-                        取消入口位于应用内的订阅管理页面，或通过下方"联系我们"与我们取得联系。
-                        取消订阅本身不产生退款，退款规则请见 <a href="/zh/refund/">退款政策</a>。
+                        在应用内"我的"页面点击"管理订阅"即可前往取消；通过 Google Play 购买的，也可以在 Google Play 的"订阅"中取消。
+                        遇到问题请通过下方"联系我们"与我们取得联系。
+                        取消订阅本身不产生退款，退款规则请见<a href="/zh/refund/">退款政策</a>。
                     </p>
 
                     <h2>四、付款处理</h2>
+                    <p>付款由您购买时所用的渠道处理。</p>
+
+                    <h3>Paddle（官网，以及从官网、GitHub、F-Droid 安装的应用）</h3>
                     <p>
-                        我们的订单服务由 <strong>Paddle.com</strong> 提供。Paddle.com 是我们产品的
-                        <strong>授权经销商（Merchant of Record）</strong>，也是您本次交易的销售方。
+                        这类订单由 <strong>Paddle.com</strong> 处理。Paddle.com 是我们产品的
+                        <strong>授权经销商（Merchant of Record）</strong>，也是该笔交易的销售方。
                         这意味着：
                     </p>
                     <ul>
@@ -84,6 +89,15 @@ const locale = resolveLocale(Astro.currentLocale);
                         <li>您的银行账单或支付记录中显示的商户名称为 <strong>Paddle</strong>，而非 Trending AI</li>
                         <li>付款流程另受 <a href="https://www.paddle.com/legal/checkout-buyer-terms" target="_blank" rel="noopener">Paddle 买家条款</a>约束</li>
                     </ul>
+
+                    <h3>Google Play（从 Google Play 安装的应用）</h3>
+                    <p>
+                        这类订单由 Google Play 收款并提供收据，付款另受
+                        <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play 服务条款</a>约束。
+                    </p>
+
+                    <h3>GitHub Sponsors</h3>
+                    <p>通过 GitHub Sponsors 赞助获得的 Pro，由 GitHub 处理付款，取消与退款按 GitHub 的规则办理。</p>
 
                     <h2>五、可接受使用</h2>
                     <p>使用本服务时，您同意不进行以下行为：</p>
@@ -129,14 +143,14 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>如果您对本条款有任何疑问，请通过以下方式联系我们：</p>
                     <ul>
                         <li>运营者：WANG HAILONG（个人开发者）</li>
-                        <li>邮箱：<a href="mailto:81813780@qq.com">81813780@qq.com</a></li>
+                        <li>邮箱：<a href="mailto:support@trendingai.cn">support@trendingai.cn</a></li>
                         <li>GitHub：<a href="https://github.com/HarlonWang/TrendingAI/issues" target="_blank" rel="noopener">提交 Issue</a></li>
                     </ul>
                 </>
             ) : (
                 <>
                     <h1>Terms of Service</h1>
-                    <p class="text-secondary">Last Updated: August 12, 2026</p>
+                    <p class="text-secondary">Last Updated: December 22, 2026</p>
 
                     <p>
                         These Terms of Service ("Terms") form an agreement between you and
@@ -185,22 +199,27 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>
                         <strong>Pro subscriptions renew automatically.</strong> Unless you cancel before the end
                         of the current billing period, your subscription renews for the same period at the
-                        then-current price. The amount and timing of each charge are disclosed at purchase, and
-                        you will receive a notice from us or our payment provider before renewal.
+                        then-current price. The amount and billing period of each charge are disclosed at
+                        purchase. Payment providers send renewal reminders only in some cases, so please rely on
+                        the expiry date shown for your subscription.
                     </p>
 
                     <h3>Cancellation</h3>
                     <p>
                         You may cancel at any time. After cancelling you keep Pro access for the remainder of the
-                        current billing period, and no further charges are made. You can cancel from the
-                        subscription management page in the app, or by contacting us using the details below.
+                        current billing period, and no further charges are made. To cancel, tap "Manage
+                        subscription" on the Me page in the app. If you bought through Google Play, you can also
+                        cancel under Subscriptions in Google Play. Contact us using the details below if you need help.
                         Cancelling does not by itself create a refund — see our <a href="/refund/">Refund Policy</a>.
                     </p>
 
                     <h2>4. Payment Processing</h2>
+                    <p>Payment is handled by the channel you purchase through.</p>
+
+                    <h3>Paddle (our website, and apps installed from our website, GitHub or F-Droid)</h3>
                     <p>
-                        Our order process is conducted by our online reseller <strong>Paddle.com</strong>.
-                        Paddle.com is the <strong>Merchant of Record</strong> for all our orders and the seller
+                        The order process is conducted by our online reseller <strong>Paddle.com</strong>.
+                        Paddle.com is the <strong>Merchant of Record</strong> for all these orders and the seller
                         of record for your purchase. This means:
                     </p>
                     <ul>
@@ -208,6 +227,18 @@ const locale = resolveLocale(Astro.currentLocale);
                         <li>Your bank or card statement will show <strong>Paddle</strong> as the merchant, not Trending AI</li>
                         <li>Checkout is additionally governed by the <a href="https://www.paddle.com/legal/checkout-buyer-terms" target="_blank" rel="noopener">Paddle Buyer Terms</a></li>
                     </ul>
+
+                    <h3>Google Play (apps installed from Google Play)</h3>
+                    <p>
+                        Google Play collects payment and issues receipts for these orders. Payment is additionally
+                        governed by the <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a>.
+                    </p>
+
+                    <h3>GitHub Sponsors</h3>
+                    <p>
+                        For Pro access received through GitHub Sponsors, GitHub handles the payment, and
+                        cancellations and refunds follow GitHub's rules.
+                    </p>
 
                     <h2>5. Acceptable Use</h2>
                     <p>When using the Service, you agree not to:</p>
@@ -262,7 +293,7 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>If you have questions about these Terms, please contact us:</p>
                     <ul>
                         <li>Operator: WANG HAILONG (individual developer)</li>
-                        <li>Email: <a href="mailto:81813780@qq.com">81813780@qq.com</a></li>
+                        <li>Email: <a href="mailto:support@trendingai.cn">support@trendingai.cn</a></li>
                         <li>GitHub: <a href="https://github.com/HarlonWang/TrendingAI/issues" target="_blank" rel="noopener">open an issue</a></li>
                     </ul>
                 </>

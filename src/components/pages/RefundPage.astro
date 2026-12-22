@@ -18,56 +18,68 @@ const locale = resolveLocale(Astro.currentLocale);
             {locale === "zh" ? (
                 <>
                     <h1>退款政策</h1>
-                    <p class="text-secondary">最后更新：2026 年 8 月 12 日</p>
+                    <p class="text-secondary">最后更新：2026 年 12 月 22 日</p>
 
                     <p>
-                        本政策适用于您通过 Trending AI 购买的 Pro 订阅。我们希望您满意，
-                        因此提供下述明确的退款规则。本政策是 <a href="/zh/terms/">服务条款</a> 的一部分。
+                        本政策适用于您在应用或官网购买的 Pro 订阅，<strong>无论通过 Paddle 还是 Google Play 付款，规则相同</strong>。
+                        本政策是<a href="/zh/terms/">服务条款</a>的一部分，不影响您依当地法律享有的退款权利。
                     </p>
 
-                    <h2>14 天无理由退款</h2>
+                    <h2>首次购买：14 天无理由退款</h2>
                     <p>
                         <strong>首次购买 Pro 订阅后 14 天内，您可以申请全额退款，无需说明理由。</strong>
-                        退款后 Pro 权益立即终止。
                     </p>
 
-                    <h2>续费的退款</h2>
+                    <h2>自动续费：14 天内可申请</h2>
                     <p>
-                        对于自动续费产生的扣款，<strong>自扣款之日起 14 天内</strong>，
-                        若您在该计费周期内尚未大量使用 Pro 功能，可申请全额退款。
+                        自动续费产生的扣款，<strong>自扣款之日起 14 天内</strong>可以申请全额退款，
+                        前提是您在该计费周期内尚未大量使用 Pro 功能（例如已用掉当期大部分 AI 额度）。
                     </p>
-                    <p>
-                        我们会在每次续费前向您发送提醒。如果您不希望继续订阅，
-                        也可以随时在到期前取消，避免产生新的扣款。
-                    </p>
+                    <p>如果不想继续订阅，请在到期前取消，避免产生新的扣款。</p>
 
                     <h2>不适用退款的情形</h2>
                     <ul>
                         <li>超过上述 14 天期限的订单</li>
-                        <li>在当期已大量使用 AI 额度（例如已消耗当期大部分配额）后申请退款</li>
                         <li>因违反<a href="/zh/terms/">服务条款</a>（如共享账号、批量抓取、滥用 AI 功能）导致账号被限制或终止</li>
-                        <li>通过非官方渠道购买的订阅</li>
+                        <li>从他人处转购等非官方渠道获得的订阅</li>
                     </ul>
                     <p>
                         即使不符合上述条件，如果您遇到了服务故障、重复扣款或其他异常情况，
-                        请直接联系我们 —— 我们会按实际情况处理。
+                        请直接联系我们，我们会按实际情况处理。
                     </p>
 
                     <h2>如何申请退款</h2>
-                    <p>您可以通过以下任一方式申请：</p>
+                    <p>
+                        发邮件到 <a href="mailto:support@trendingai.cn">support@trendingai.cn</a>，
+                        写明 Trending AI 账号邮箱、购买时间和付款渠道，并附上收据中的订单号。
+                        我们会在 <strong>5 个工作日</strong>内答复。您也可以直接找付款渠道：
+                    </p>
                     <ul>
-                        <li>在应用内的订阅管理页面发起</li>
-                        <li>通过下方"联系我们"与我们取得联系，请提供订单邮箱与购买时间</li>
-                        <li>直接联系我们的支付服务商 Paddle：<a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a></li>
+                        <li><strong>Paddle</strong>：在 <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a> 提交申请</li>
+                        <li>
+                            <strong>Google Play</strong>：购买后 48 小时内，可以直接<a href="https://support.google.com/googleplay/answer/15574897" target="_blank" rel="noopener">向 Google 申请</a>，由 Google 决定是否退款。
+                            超过 48 小时，或 Google 没有批准，只要仍在上述 14 天内，都可以发邮件给我们
+                        </li>
                     </ul>
 
                     <h2>退款处理</h2>
                     <ul>
-                        <li>我们会在收到申请后的 <strong>5 个工作日</strong>内答复</li>
-                        <li>退款由我们的授权经销商 <strong>Paddle</strong> 原路退回至您的原支付方式</li>
-                        <li>资金到账时间取决于您的发卡行或支付渠道，通常为 <strong>5–10 个工作日</strong></li>
-                        <li>退款以购买时的实付金额与币种计算</li>
+                        <li>退款由收款的渠道（Paddle 或 Google Play）原路退回，按购买时的实付金额与币种计算</li>
+                        <li>到账时间取决于付款渠道和您的发卡行，通常为 <strong>5–10 个工作日</strong></li>
+                        <li>退款后，Pro 权益立即终止，订阅不再续费</li>
                     </ul>
+
+                    <h2>GitHub 赞助</h2>
+                    <p>
+                        通过 GitHub Sponsors 赞助获得的 Pro 不属于订阅购买，付款由 GitHub 处理，
+                        取消与退款按 GitHub 的规则办理，不适用上述 14 天退款。
+                    </p>
+
+                    <h2>注销账号前请先申请退款</h2>
+                    <p>
+                        <a href="/zh/delete-account/">注销账号</a>不会自动退款，剩余的 Pro 时长会作废。
+                        注销后我们不再保留您的订阅记录，难以核实订单。如果需要退款，请先申请，退款完成后再注销。
+                    </p>
 
                     <h2>取消订阅与退款的区别</h2>
                     <p>
@@ -80,65 +92,83 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>如果您对本政策有任何疑问，或需要申请退款：</p>
                     <ul>
                         <li>运营者：WANG HAILONG（个人开发者）</li>
-                        <li>邮箱：<a href="mailto:81813780@qq.com">81813780@qq.com</a></li>
+                        <li>邮箱：<a href="mailto:support@trendingai.cn">support@trendingai.cn</a></li>
                         <li>GitHub：<a href="https://github.com/HarlonWang/TrendingAI/issues" target="_blank" rel="noopener">提交 Issue</a></li>
                     </ul>
                 </>
             ) : (
                 <>
                     <h1>Refund Policy</h1>
-                    <p class="text-secondary">Last Updated: August 12, 2026</p>
+                    <p class="text-secondary">Last Updated: December 22, 2026</p>
 
                     <p>
-                        This policy applies to Pro subscriptions purchased from Trending AI. We want you to be
-                        satisfied, so we offer the clear refund terms below. This policy forms part of our
-                        <a href="/terms/"> Terms of Service</a>.
+                        This policy applies to Pro subscriptions purchased in our app or on our website.
+                        <strong> The same rules apply whether you paid through Paddle or Google Play.</strong> It
+                        forms part of our <a href="/terms/">Terms of Service</a> and does not affect any refund
+                        rights you have under local law.
                     </p>
 
-                    <h2>14-Day Money-Back Guarantee</h2>
+                    <h2>First Purchase: 14-Day Money-Back Guarantee</h2>
                     <p>
                         <strong>You may request a full refund within 14 days of your first Pro purchase, no
-                        reason required.</strong> Pro access ends immediately once the refund is issued.
+                        reason required.</strong>
                     </p>
 
-                    <h2>Refunds on Renewals</h2>
+                    <h2>Automatic Renewals: Within 14 Days</h2>
                     <p>
                         For automatic renewal charges, you may request a full refund <strong>within 14 days of
                         the charge</strong>, provided you have not made substantial use of Pro features during
-                        that billing period.
+                        that billing period (for example, using most of that period's AI quota).
                     </p>
-                    <p>
-                        We send a reminder before each renewal. If you no longer wish to subscribe, you can also
-                        cancel at any time before renewal to avoid further charges.
-                    </p>
+                    <p>If you no longer wish to subscribe, cancel before renewal to avoid further charges.</p>
 
                     <h2>When Refunds Are Not Available</h2>
                     <ul>
                         <li>Orders outside the 14-day window described above</li>
-                        <li>Requests made after substantial use of AI quota in the current period</li>
                         <li>Accounts restricted or terminated for breaching our <a href="/terms/">Terms of Service</a> (e.g. account sharing, bulk scraping, abuse of AI features)</li>
-                        <li>Subscriptions purchased through unofficial channels</li>
+                        <li>Subscriptions obtained through unofficial channels, such as resale by others</li>
                     </ul>
                     <p>
                         Even if your request falls outside these terms, please contact us if you experienced a
-                        service failure, duplicate charge or other problem — we will review it on the merits.
+                        service failure, duplicate charge or other problem. We will review it on the merits.
                     </p>
 
                     <h2>How to Request a Refund</h2>
-                    <p>You can request a refund in any of these ways:</p>
+                    <p>
+                        Email <a href="mailto:support@trendingai.cn">support@trendingai.cn</a> with your Trending AI
+                        account email, purchase date, payment channel and the order number on your receipt. We
+                        respond within <strong>5 business days</strong>. You can also go to the payment channel directly:
+                    </p>
                     <ul>
-                        <li>From the subscription management page in the app</li>
-                        <li>By contacting us using the details below, including your order email and purchase date</li>
-                        <li>By contacting our payment provider Paddle directly at <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a></li>
+                        <li><strong>Paddle</strong>: submit a request at <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a></li>
+                        <li>
+                            <strong>Google Play</strong>: within 48 hours of purchase, you can <a href="https://support.google.com/googleplay/answer/15574897" target="_blank" rel="noopener">request a refund from Google</a>,
+                            which decides whether to approve it. After 48 hours, or if Google declines, email us as
+                            long as you are still within the 14-day window above
+                        </li>
                     </ul>
 
                     <h2>Processing</h2>
                     <ul>
-                        <li>We respond to refund requests within <strong>5 business days</strong></li>
-                        <li>Refunds are issued by our authorised reseller <strong>Paddle</strong> to your original payment method</li>
-                        <li>Funds typically arrive in <strong>5–10 business days</strong>, depending on your bank or payment provider</li>
-                        <li>Refunds are calculated on the amount and currency actually paid</li>
+                        <li>Refunds are issued by the channel that took the payment (Paddle or Google Play) to your original payment method, in the amount and currency actually paid</li>
+                        <li>Funds typically arrive in <strong>5–10 business days</strong>, depending on the payment channel and your bank</li>
+                        <li>Once refunded, Pro access ends immediately and the subscription no longer renews</li>
                     </ul>
+
+                    <h2>GitHub Sponsors</h2>
+                    <p>
+                        Pro access received by sponsoring us on GitHub is not a subscription purchase. GitHub handles
+                        the payment, and cancellations and refunds follow GitHub's rules. The 14-day refund above
+                        does not apply.
+                    </p>
+
+                    <h2>Request a Refund Before Deleting Your Account</h2>
+                    <p>
+                        <a href="/delete-account/">Deleting your account</a> does not trigger a refund, and any
+                        remaining Pro time is forfeited. We no longer keep your subscription record after deletion,
+                        which makes an order hard to verify. If you want a refund, request it first and delete your
+                        account once it is complete.
+                    </p>
 
                     <h2>Cancellation vs. Refund</h2>
                     <p>
@@ -151,7 +181,7 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>If you have questions about this policy or want to request a refund:</p>
                     <ul>
                         <li>Operator: WANG HAILONG (individual developer)</li>
-                        <li>Email: <a href="mailto:81813780@qq.com">81813780@qq.com</a></li>
+                        <li>Email: <a href="mailto:support@trendingai.cn">support@trendingai.cn</a></li>
                         <li>GitHub: <a href="https://github.com/HarlonWang/TrendingAI/issues" target="_blank" rel="noopener">open an issue</a></li>
                     </ul>
                 </>
