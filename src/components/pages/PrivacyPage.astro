@@ -89,6 +89,12 @@ const locale = resolveLocale(Astro.currentLocale);
                         用于改进产品和防止滥用，90 天后自动删除。
                     </p>
 
+                    <h3>邮件订阅</h3>
+                    <p>
+                        当您订阅每日精选邮件时，我们会记录您的邮箱、邮件语言、订阅来源，以及订阅和退订的时间。
+                        订阅不需要登录，也不与账号关联；仅当订阅邮箱与账号邮箱相同时，会随账号注销一起删除。
+                    </p>
+
                     <h3>反馈信息</h3>
                     <p>
                         当您提交反馈时，我们会记录反馈内容，以及您选填的邮箱、页面地址和浏览器标识。
@@ -147,6 +153,7 @@ const locale = resolveLocale(Astro.currentLocale);
                         <li>AI 功能使用记录（模型、额度、时间）：保留至您注销账号</li>
                         <li>AI 提问原文：保留 90 天，注销账号时提前删除</li>
                         <li>AI 生成的图片：暂不设固定删除期限；保存时没有记录归属，无法随账号注销删除</li>
+                        <li>邮件订阅信息：退订后停止发送，但记录仍会保留；注销使用同一邮箱的账号或发邮件要求时删除</li>
                         <li>反馈与回信记录：保留 12 个月；用账号邮箱提交的，注销账号时提前删除。我们邮箱中的邮件副本不会自动删除，可以发邮件要求删除</li>
                         <li>
                             使用统计：暂不设固定删除期限，长期保留用于跨年度的趋势与留存分析
@@ -266,6 +273,13 @@ const locale = resolveLocale(Astro.currentLocale);
                         deleted automatically after 90 days.
                     </p>
 
+                    <h3>Newsletter</h3>
+                    <p>
+                        When you subscribe to Daily Picks by email, we record your email address, email language, where you
+                        subscribed, and when you subscribed or unsubscribed. No account is needed and the subscription is not
+                        linked to one; it is deleted with your account only if both use the same email address.
+                    </p>
+
                     <h3>Feedback</h3>
                     <p>
                         When you submit feedback, we record its content along with the email you optionally
@@ -331,6 +345,7 @@ const locale = resolveLocale(Astro.currentLocale);
                         <li>AI feature usage records (model, credits, time): retained until you delete your account</li>
                         <li>Text of your AI questions: retained for 90 days, or deleted earlier with your account</li>
                         <li>AI-generated images: no fixed deletion period for now; they are stored without a record of who created them, so they cannot be deleted with your account</li>
+                        <li>Newsletter subscription: emails stop when you unsubscribe, but the record is kept until you delete an account with the same email address or email us to remove it</li>
                         <li>Feedback and support replies: retained for 12 months, or deleted earlier with your account if submitted with your account email. Copies in our mailbox are not deleted automatically; email us to have them removed</li>
                         <li>
                             Usage statistics: no fixed deletion period for now — retained long term for

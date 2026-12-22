@@ -19,7 +19,8 @@ const locale = resolveLocale(Astro.currentLocale);
                 <>
                     <h1>注销账号</h1>
                     <p>
-                        您可以随时注销 Trending AI 账号。<strong>注销后立即生效，账号和数据无法恢复。</strong>
+                        您可以随时注销 Trending AI 账号。在应用内确认后立即生效，通过邮件申请的在您确认后 7 天内完成。
+                        <strong>注销后，账号和数据无法恢复。</strong>
                     </p>
 
                     <h2>在应用内注销</h2>
@@ -38,6 +39,10 @@ const locale = resolveLocale(Astro.currentLocale);
                         如果您已卸载应用或无法登录，请<strong>用账号的登录邮箱</strong>发邮件到
                         <a href="mailto:support@trendingai.cn">support@trendingai.cn</a>，说明要注销账号。
                         我们会回信请您确认，并在您确认后 7 天内完成。
+                    </p>
+                    <p>
+                        如果是用 GitHub 登录、账号没有邮箱记录又无法登录，请在邮件中写明 GitHub 用户名，
+                        我们会先核实该 GitHub 账号属于您，再处理注销。
                     </p>
 
                     <h2>注销前需要先处理的情况</h2>
@@ -79,7 +84,8 @@ const locale = resolveLocale(Astro.currentLocale);
                     <h1>Delete Your Account</h1>
                     <p>
                         You can delete your Trending AI account at any time.
-                        <strong>Deletion takes effect immediately, and your account and data cannot be recovered.</strong>
+                        Deletion in the app takes effect as soon as you confirm; email requests are completed within 7 days of
+                        your confirmation. <strong>Once deleted, your account and data cannot be recovered.</strong>
                     </p>
 
                     <h2>Delete in the App</h2>
@@ -100,6 +106,10 @@ const locale = resolveLocale(Astro.currentLocale);
                         <a href="mailto:support@trendingai.cn">support@trendingai.cn</a>
                         <strong>from the address you sign in with</strong> and ask us to delete your account. We will reply
                         asking you to confirm, and complete the deletion within 7 days of your confirmation.
+                    </p>
+                    <p>
+                        If you signed in with GitHub, have no email on file, and can't sign in, include your GitHub username in
+                        the email. We will verify that the GitHub account is yours before deleting anything.
                     </p>
 
                     <h2>Before You Delete</h2>
