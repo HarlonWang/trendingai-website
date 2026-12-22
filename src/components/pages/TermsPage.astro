@@ -39,8 +39,9 @@ const locale = resolveLocale(Astro.currentLocale);
 
                     <h2>二、账号</h2>
                     <p>
-                        登录是可选的。不登录仍可浏览全部榜单内容，但无法使用 AI 对话与 Pro 功能。
-                        登录通过第三方认证服务提供，您需对账号安全及账号下的活动负责。
+                        登录是可选的。不登录也可以浏览全部榜单内容、使用 AI 对话；在应用商店版中购买 Pro 也不要求登录，
+                        您之后登录，这笔订阅会归到您的登录账号。通过其他渠道购买 Pro 需要先登录。
+                        登录由我们自己的服务完成（邮箱验证码或 GitHub 授权），您需对账号安全及账号下的活动负责。
                     </p>
 
                     <h2>三、Pro 订阅</h2>
@@ -70,7 +71,7 @@ const locale = resolveLocale(Astro.currentLocale);
                     <h3>取消订阅</h3>
                     <p>
                         您可以随时取消订阅，取消后当前计费周期内仍可继续使用 Pro 权益，到期后不再续费。
-                        在应用内"我的"页面点击"管理订阅"即可前往取消；通过 Google Play 购买的，也可以在 Google Play 的"订阅"中取消。
+                        在应用内"我的"页面点击"管理订阅"即可前往取消；通过 Google Play 购买的，也可以在 Google Play 的"订阅"中取消；通过 App Store 购买的，在 iPhone"设置"里的 Apple 账户 →"订阅"中取消。
                         遇到问题请通过下方"联系我们"与我们取得联系。
                         取消订阅本身不产生退款，退款规则请见<a href="/zh/refund/">退款政策</a>。
                     </p>
@@ -94,6 +95,12 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>
                         这类订单由 Google Play 收款并提供收据，付款另受
                         <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play 服务条款</a>约束。
+                    </p>
+
+                    <h3>App Store（从 App Store 安装的应用）</h3>
+                    <p>
+                        这类订单由 Apple 收款并提供收据，扣款至您的 Apple 账户，付款另受
+                        <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple 媒体服务条款</a>约束。
                     </p>
 
                     <h3>GitHub Sponsors</h3>
@@ -123,6 +130,7 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>
                         我们可能随时调整、暂停或终止本服务的全部或部分功能。
                         若因我们主动终止服务导致您已付费的订阅无法继续使用，我们将按未使用的剩余周期按比例退款。
+                        通过 App Store 购买的订阅由 Apple 收款，请先<a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">向 Apple 申请退款</a>；Apple 未批准的，请联系我们处理。
                     </p>
 
                     <h2>八、免责声明与责任限制</h2>
@@ -173,9 +181,11 @@ const locale = resolveLocale(Astro.currentLocale);
 
                     <h2>2. Accounts</h2>
                     <p>
-                        Signing in is optional. Without an account you can still browse all trending content, but
-                        AI chat and Pro features are unavailable. Authentication is provided by a third-party
-                        service. You are responsible for keeping your account secure and for activity under it.
+                        Signing in is optional. Without signing in you can browse all trending content and use AI chat.
+                        Buying Pro in the app store versions does not require signing in either; if you sign in
+                        later, the subscription moves to the account you sign in to. Buying Pro through any other
+                        channel requires signing in first. Authentication is handled by our own service
+                        (email verification code or GitHub authorization). You are responsible for keeping your account secure and for activity under it.
                     </p>
 
                     <h2>3. Pro Subscription</h2>
@@ -209,7 +219,8 @@ const locale = resolveLocale(Astro.currentLocale);
                         You may cancel at any time. After cancelling you keep Pro access for the remainder of the
                         current billing period, and no further charges are made. To cancel, tap "Manage
                         subscription" on the Me page in the app. If you bought through Google Play, you can also
-                        cancel under Subscriptions in Google Play. Contact us using the details below if you need help.
+                        cancel under Subscriptions in Google Play; if you bought through the App Store, cancel in iPhone
+                        Settings → your Apple Account → Subscriptions. Contact us using the details below if you need help.
                         Cancelling does not by itself create a refund — see our <a href="/refund/">Refund Policy</a>.
                     </p>
 
@@ -232,6 +243,13 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>
                         Google Play collects payment and issues receipts for these orders. Payment is additionally
                         governed by the <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a>.
+                    </p>
+
+                    <h3>App Store (apps installed from the App Store)</h3>
+                    <p>
+                        Apple collects payment and issues receipts for these orders, charged to your Apple Account.
+                        Payment is additionally governed by the
+                        <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple Media Services Terms</a>.
                     </p>
 
                     <h3>GitHub Sponsors</h3>
@@ -269,7 +287,9 @@ const locale = resolveLocale(Astro.currentLocale);
                     <p>
                         We may modify, suspend or discontinue any part of the Service. If we discontinue the
                         Service and you have an active paid subscription, we will refund the unused portion on a
-                        pro-rata basis.
+                        pro-rata basis. Apple collects payment for subscriptions bought through the App Store, so please
+                        <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">request a refund from Apple</a>
+                        first; if Apple does not approve it, contact us and we will resolve it with you.
                     </p>
 
                     <h2>8. Disclaimer and Limitation of Liability</h2>
