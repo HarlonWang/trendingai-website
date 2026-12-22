@@ -18,7 +18,7 @@ const locale = resolveLocale(Astro.currentLocale);
             {locale === "zh" ? (
                 <>
                     <h1>隐私政策</h1>
-                    <p class="text-secondary">最后更新：2026 年 9 月 13 日</p>
+                    <p class="text-secondary">最后更新：2026 年 12 月 22 日</p>
 
                     <p>
                         Trending AI（以下简称"我们"）重视您的隐私。本政策说明我们在您使用 Trending AI
@@ -72,6 +72,7 @@ const locale = resolveLocale(Astro.currentLocale);
                         登录是可选的 —— 不登录仍可浏览全部榜单内容，但无法使用 AI 对话与 Pro 功能。
                         当您选择登录时，认证由我们自己的服务完成（邮箱验证码或 GitHub 授权），并存储：邮箱地址，
                         以及第三方账号的公开资料（如 GitHub 用户名、显示名、头像、简介）。
+                        使用 GitHub 登录时，我们还会加密保存 GitHub 授权令牌，用于在应用内提供 GitHub 相关功能。
                     </p>
 
                     <h3>安装标识</h3>
@@ -84,6 +85,14 @@ const locale = resolveLocale(Astro.currentLocale);
                     <h3>AI 功能使用记录</h3>
                     <p>
                         当您使用 AI 对话功能时，我们会记录所用模型、消耗的额度与时间，用于计费和配额控制。
+                        我们还会保存<strong>您发送的提问原文</strong>（不含 AI 的回复），与安装标识关联，
+                        用于改进产品和防止滥用，90 天后自动删除。
+                    </p>
+
+                    <h3>邮件订阅</h3>
+                    <p>
+                        当您订阅每日精选邮件时，我们会记录您的邮箱、邮件语言、订阅来源，以及订阅和退订的时间。
+                        订阅不需要登录，也不与账号关联；仅当订阅邮箱与账号邮箱相同时，会随账号注销一起删除。
                     </p>
 
                     <h3>反馈信息</h3>
@@ -96,7 +105,7 @@ const locale = resolveLocale(Astro.currentLocale);
                     <ul>
                         <li>精确地理位置信息</li>
                         <li>通讯录、日历、文件等设备敏感数据</li>
-                        <li>支付信息（Pro 订阅由 Paddle 处理，GitHub Sponsors 赞助由 GitHub 处理，我们不接触您的支付资料）</li>
+                        <li>支付信息（Pro 订阅由 Paddle 或 Google Play 处理，GitHub Sponsors 赞助由 GitHub 处理，我们不接触您的支付资料）</li>
                     </ul>
 
                     <h2>数据共享</h2>
@@ -127,8 +136,9 @@ const locale = resolveLocale(Astro.currentLocale);
                     <ul>
                         <li>Paddle：Pro 订阅收款（我们只收到订阅状态，不接触支付资料）</li>
                         <li>Aptabase：使用统计（仅限应用 1.3.0 及更早版本，正在退出）</li>
-                        <li>Resend：订阅邮件与登录验证码发送（订阅邮件含打开情况统计）</li>
-                        <li>Cloudflare：服务器与数据库托管</li>
+                        <li>Google Play、RevenueCat：Google Play 版的 Pro 订阅收款与订阅状态同步（同样不接触支付资料）</li>
+                        <li>Amazon SES：订阅邮件、验证码与反馈通知邮件发送</li>
+                        <li>Cloudflare：服务器与数据库托管、客服邮件收发</li>
                     </ul>
 
                     <h2>数据安全</h2>
@@ -140,17 +150,23 @@ const locale = resolveLocale(Astro.currentLocale);
                     <h2>数据保留</h2>
                     <ul>
                         <li>账号信息：保留至您注销账号</li>
-                        <li>AI 功能使用记录（含已下线功能的历史报告）：保留至您注销账号</li>
-                        <li>反馈信息：保留 12 个月</li>
+                        <li>AI 功能使用记录（模型、额度、时间）：保留至您注销账号</li>
+                        <li>AI 提问原文：保留 90 天，注销账号时提前删除</li>
+                        <li>AI 生成的图片：暂不设固定删除期限；保存时没有记录归属，无法随账号注销删除</li>
+                        <li>邮件订阅信息：退订后停止发送，但记录仍会保留；注销使用同一邮箱的账号或发邮件要求时删除</li>
+                        <li>反馈与回信记录：保留 12 个月；用账号邮箱提交的，注销账号时提前删除。我们邮箱中的邮件副本不会自动删除，可以发邮件要求删除</li>
                         <li>
                             使用统计：暂不设固定删除期限，长期保留用于跨年度的趋势与留存分析
-                            （不含直接身份信息）；1.3.0 及更早版本产生的统计由 Aptabase 按其策略保留
+                            （不含直接身份信息），注销账号后去掉与账号的关联；1.3.0 及更早版本产生的统计由 Aptabase 按其策略保留
                         </li>
                     </ul>
 
                     <h2>您的权利</h2>
                     <p>
-                        您可以通过 GitHub Issue 或应用内反馈入口联系我们，请求查询、导出或删除您的个人数据。
+                        您可以随时注销账号，步骤和删除范围见<a href="/zh/delete-account/">注销账号</a>。
+                        如需查询、导出或删除其他个人数据，请发邮件到
+                        <a href="mailto:support@trendingai.cn">support@trendingai.cn</a>，或使用应用内反馈入口。
+                        请不要在公开的 GitHub Issue 中填写个人信息。
                     </p>
 
                     <h2>儿童隐私</h2>
@@ -176,7 +192,7 @@ const locale = resolveLocale(Astro.currentLocale);
             ) : (
                 <>
                     <h1>Privacy Policy</h1>
-                    <p class="text-secondary">Last Updated: September 13, 2026</p>
+                    <p class="text-secondary">Last Updated: December 22, 2026</p>
 
                     <p>
                         Trending AI ("we") values your privacy. This policy explains how we collect, use, and
@@ -237,7 +253,8 @@ const locale = resolveLocale(Astro.currentLocale);
                         and Pro features require one. When you choose to sign in, authentication is handled by our
                         own service (email verification code or GitHub authorization), and we store your email address
                         along with public profile data from the third-party account (such as GitHub username, display
-                        name, avatar, and bio).
+                        name, avatar, and bio). If you sign in with GitHub, we also store the GitHub authorization token in
+                        encrypted form to provide GitHub features in the app.
                     </p>
 
                     <h3>Installation Identifier</h3>
@@ -251,7 +268,16 @@ const locale = resolveLocale(Astro.currentLocale);
                     <h3>AI Feature Usage Records</h3>
                     <p>
                         When you use AI chat, we record the model used, credits consumed, and timestamps for
-                        billing and quota control.
+                        billing and quota control. We also store <strong>the text of the questions you send</strong> (not the
+                        AI's replies), linked to the installation identifier, to improve the product and prevent abuse. It is
+                        deleted automatically after 90 days.
+                    </p>
+
+                    <h3>Newsletter</h3>
+                    <p>
+                        When you subscribe to Daily Picks by email, we record your email address, email language, where you
+                        subscribed, and when you subscribed or unsubscribed. No account is needed and the subscription is not
+                        linked to one; it is deleted with your account only if both use the same email address.
                     </p>
 
                     <h3>Feedback</h3>
@@ -264,7 +290,7 @@ const locale = resolveLocale(Astro.currentLocale);
                     <ul>
                         <li>Precise geographic location</li>
                         <li>Contacts, calendar, files, or other sensitive device data</li>
-                        <li>Payment information (Pro subscriptions are handled by Paddle and GitHub Sponsors by GitHub; we never see your payment details)</li>
+                        <li>Payment information (Pro subscriptions are handled by Paddle or Google Play, and GitHub Sponsors by GitHub; we never see your payment details)</li>
                     </ul>
 
                     <h2>Data Sharing</h2>
@@ -301,8 +327,9 @@ const locale = resolveLocale(Astro.currentLocale);
                     <ul>
                         <li>Paddle: Pro subscription payments (we only receive subscription status, never payment details)</li>
                         <li>Aptabase: usage statistics (app 1.3.0 and earlier only; being retired)</li>
-                        <li>Resend: newsletter and sign-in verification code delivery (newsletter includes open tracking)</li>
-                        <li>Cloudflare: server and database hosting</li>
+                        <li>Google Play and RevenueCat: Pro subscription payments and status sync for the Google Play version (again, never payment details)</li>
+                        <li>Amazon SES: delivery of the newsletter, verification codes, and feedback notifications</li>
+                        <li>Cloudflare: server and database hosting, and support email</li>
                     </ul>
 
                     <h2>Data Security</h2>
@@ -315,19 +342,25 @@ const locale = resolveLocale(Astro.currentLocale);
                     <h2>Data Retention</h2>
                     <ul>
                         <li>Account information: retained until you delete your account</li>
-                        <li>AI feature usage records (including historical reports from discontinued features): retained until you delete your account</li>
-                        <li>Feedback: retained for 12 months</li>
+                        <li>AI feature usage records (model, credits, time): retained until you delete your account</li>
+                        <li>Text of your AI questions: retained for 90 days, or deleted earlier with your account</li>
+                        <li>AI-generated images: no fixed deletion period for now; they are stored without a record of who created them, so they cannot be deleted with your account</li>
+                        <li>Newsletter subscription: emails stop when you unsubscribe, but the record is kept until you delete an account with the same email address or email us to remove it</li>
+                        <li>Feedback and support replies: retained for 12 months, or deleted earlier with your account if submitted with your account email. Copies in our mailbox are not deleted automatically; email us to have them removed</li>
                         <li>
                             Usage statistics: no fixed deletion period for now — retained long term for
-                            multi-year trend and retention analysis (no direct identifiers); statistics
+                            multi-year trend and retention analysis (no direct identifiers), and unlinked from your
+                            account when you delete it; statistics
                             produced by app 1.3.0 and earlier are retained per Aptabase's own policy
                         </li>
                     </ul>
 
                     <h2>Your Rights</h2>
                     <p>
-                        You may contact us via GitHub Issues or the in-app feedback form to request access to,
-                        export of, or deletion of your personal data.
+                        You can delete your account at any time; see <a href="/delete-account/">Delete Your Account</a>
+                        for the steps and what is removed. To request access to, export of, or deletion of other personal
+                        data, email <a href="mailto:support@trendingai.cn">support@trendingai.cn</a> or use the in-app
+                        feedback form. Please do not post personal information in public GitHub Issues.
                     </p>
 
                     <h2>Children's Privacy</h2>

@@ -63,6 +63,8 @@ const en = {
 
     "privacy.title": "Privacy Policy - Trending AI",
     "privacy.description": "Trending AI privacy policy",
+    "deleteAccount.title": "Delete Your Account - Trending AI",
+    "deleteAccount.description": "How to delete your Trending AI account and what data is removed",
 
     "terms.title": "Terms of Service - Trending AI",
     "terms.description": "Trending AI terms of service, subscription and billing terms",
@@ -178,6 +180,8 @@ const zh: Record<UIKey, string> = {
 
     "privacy.title": "隐私政策 - Trending AI",
     "privacy.description": "Trending AI 隐私政策",
+    "deleteAccount.title": "注销账号 - Trending AI",
+    "deleteAccount.description": "如何注销 Trending AI 账号，以及会删除哪些数据",
 
     "terms.title": "服务条款 - Trending AI",
     "terms.description": "Trending AI 服务条款、订阅与计费规则",
