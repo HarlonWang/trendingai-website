@@ -1,0 +1,201 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TopNav from "../TopNav.astro";
+import Footer from "../Footer.astro";
+import { resolveLocale, t } from "../../i18n";
+
+const locale = resolveLocale(Astro.currentLocale);
+---
+
+<BaseLayout
+    title={t(locale, "deleteAccount.title")}
+    description={t(locale, "deleteAccount.description")}
+    canonicalPath="/delete-account/"
+>
+    <TopNav />
+    <main class="pt-20 pb-16 px-4">
+        <article class="max-w-3xl mx-auto prose">
+            {locale === "zh" ? (
+                <>
+                    <h1>注销账号</h1>
+                    <p>
+                        您可以随时注销 Trending AI 账号。<strong>注销后立即生效，账号和数据无法恢复。</strong>
+                    </p>
+
+                    <h2>在应用内注销</h2>
+                    <ol>
+                        <li>打开 Trending AI 并登录，进入"我的"页面</li>
+                        <li>点击页面底部的"注销账号"</li>
+                        <li>输入发送到账号邮箱的验证码，确认注销</li>
+                    </ol>
+                    <p>
+                        没有看到"注销账号"？请先更新到最新版本；仍然没有时，请用下面的邮件方式。
+                        早期用 GitHub 登录的账号可能没有邮箱记录，请退出后用 GitHub 重新登录一次再注销。
+                    </p>
+
+                    <h2>通过邮件注销</h2>
+                    <p>
+                        如果您已卸载应用或无法登录，请<strong>用账号的登录邮箱</strong>发邮件到
+                        <a href="mailto:support@trendingai.cn">support@trendingai.cn</a>，说明要注销账号。
+                        我们会回信请您确认，并在您确认后 7 天内完成。
+                    </p>
+
+                    <h2>注销前需要先处理的情况</h2>
+                    <p>注销账号不会自动取消订阅。为避免继续扣费，以下情况需要先处理：</p>
+                    <ul>
+                        <li>Pro 订阅仍会自动续费：请先在购买渠道取消续费</li>
+                        <li>正在通过 GitHub Sponsors 赞助：请先在 GitHub 取消，通常到当期结束后才能注销</li>
+                    </ul>
+                    <p>取消续费后即可注销，不必等到期；<strong>剩余的 Pro 时长会随账号一起作废</strong>。</p>
+
+                    <h2>会删除的数据</h2>
+                    <ul>
+                        <li>账号资料、登录状态，以及我们保存的 GitHub 授权令牌</li>
+                        <li>云端收藏</li>
+                        <li>AI 额度与使用记录</li>
+                        <li>您用过的设备上的 AI 提问记录（与他人共用设备时，对方在该设备上的提问记录也会删除）</li>
+                        <li>账号邮箱对应的每日精选邮件订阅、反馈与回信记录</li>
+                        <li>我们保存的订阅状态记录</li>
+                    </ul>
+
+                    <h2>不会随注销删除的数据</h2>
+                    <ul>
+                        <li>使用统计：去掉与账号的关联后保留，仍带有随机的安装标识</li>
+                        <li>AI 生成的图片：保存时没有记录归属，无法按账号查找。如果您有图片链接，可以发邮件请我们删除</li>
+                        <li>用其他邮箱提交的反馈或订阅：请发邮件告诉我们</li>
+                        <li>邮件往来：我们邮箱里收到的邮件副本不会自动删除，可以发邮件要求删除</li>
+                        <li>数据库备份：已删除的数据最长约 30 天后从备份中消失</li>
+                        <li>
+                            第三方保存的记录：Paddle、Google Play、GitHub 等的交易记录，以及 AI 服务商收到的对话内容，
+                            按各自的政策保留
+                        </li>
+                    </ul>
+                    <p>保存在您设备上的内容，可以通过卸载应用或清除应用数据来删除。</p>
+
+                    <p>更多说明见<a href="/zh/privacy/">隐私政策</a>。</p>
+                </>
+            ) : (
+                <>
+                    <h1>Delete Your Account</h1>
+                    <p>
+                        You can delete your Trending AI account at any time.
+                        <strong>Deletion takes effect immediately, and your account and data cannot be recovered.</strong>
+                    </p>
+
+                    <h2>Delete in the App</h2>
+                    <ol>
+                        <li>Open Trending AI, sign in, and go to the "Me" page</li>
+                        <li>Tap "Delete account" at the bottom of the page</li>
+                        <li>Enter the code sent to your account email and confirm</li>
+                    </ol>
+                    <p>
+                        Don't see "Delete account"? Update to the latest version first; if it still isn't there, use the
+                        email option below. Some early GitHub accounts have no email on file: sign out, sign in with
+                        GitHub again, then delete the account.
+                    </p>
+
+                    <h2>Delete by Email</h2>
+                    <p>
+                        If you have uninstalled the app or can't sign in, email
+                        <a href="mailto:support@trendingai.cn">support@trendingai.cn</a>
+                        <strong>from the address you sign in with</strong> and ask us to delete your account. We will reply
+                        asking you to confirm, and complete the deletion within 7 days of your confirmation.
+                    </p>
+
+                    <h2>Before You Delete</h2>
+                    <p>Deleting your account does not cancel a subscription. To avoid further charges, first deal with:</p>
+                    <ul>
+                        <li>A Pro subscription that still renews automatically: cancel renewal where you bought it</li>
+                        <li>An active GitHub Sponsors sponsorship: cancel it on GitHub; you can usually delete your account once the current period ends</li>
+                    </ul>
+                    <p>
+                        After cancelling renewal you can delete right away without waiting for the period to end, but
+                        <strong>any remaining Pro time is forfeited</strong>.
+                    </p>
+
+                    <h2>What Is Deleted</h2>
+                    <ul>
+                        <li>Account profile, sign-in sessions, and the GitHub authorization token we store</li>
+                        <li>Favorites synced to the cloud</li>
+                        <li>AI credits and usage records</li>
+                        <li>AI questions sent from devices you have used (on a shared device, this includes other people's questions)</li>
+                        <li>The Daily Picks subscription, feedback, and support replies tied to your account email</li>
+                        <li>The subscription status records we hold</li>
+                    </ul>
+
+                    <h2>What Is Not Deleted</h2>
+                    <ul>
+                        <li>Usage statistics: kept without the link to your account; they still carry the random installation identifier</li>
+                        <li>AI-generated images: stored without a record of who created them, so we can't find them by account. If you have an image's link, email us and we will delete it</li>
+                        <li>Feedback or newsletter subscriptions under a different email address: email us about them</li>
+                        <li>Email correspondence: copies in our mailbox are not deleted automatically; email us to have them removed</li>
+                        <li>Database backups: deleted data disappears from backups after about 30 days at most</li>
+                        <li>
+                            Records held by third parties: transactions at Paddle, Google Play, or GitHub, and conversation
+                            content received by AI providers, are kept under their own policies
+                        </li>
+                    </ul>
+                    <p>To remove content stored on your device, uninstall the app or clear its data.</p>
+
+                    <p>See our <a href="/privacy/">Privacy Policy</a> for more.</p>
+                </>
+            )}
+        </article>
+    </main>
+    <Footer />
+</BaseLayout>
+
+<style>
+    .prose {
+        color: var(--color-on-surface);
+        line-height: 1.75;
+    }
+    .prose h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-top: 2.5rem;
+        margin-bottom: 1rem;
+        color: var(--color-on-surface);
+    }
+    .prose h1:first-child {
+        margin-top: 0;
+    }
+    .prose h2 {
+        font-size: 1.375rem;
+        font-weight: 600;
+        margin-top: 2rem;
+        margin-bottom: 0.75rem;
+        color: var(--color-on-surface);
+    }
+    .prose h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+        margin-top: 1.5rem;
+        margin-bottom: 0.5rem;
+        color: var(--color-on-surface);
+    }
+    .prose p {
+        margin-bottom: 1rem;
+    }
+    .prose ol {
+        list-style-type: decimal;
+        padding-left: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    .prose ul {
+        list-style-type: disc;
+        padding-left: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    .prose li {
+        margin-bottom: 0.25rem;
+    }
+    .prose a {
+        color: var(--color-primary);
+        text-decoration: underline;
+    }
+    .text-secondary {
+        color: var(--color-on-surface-variant);
+        font-size: 0.875rem;
+    }
+</style>
